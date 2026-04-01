@@ -1,0 +1,39 @@
+:root {
+  /* Colors */
+  --centivo-charcoal: #2D2A26;
+  --centivo-amber: #E8A317;
+  --centivo-cream: #FAF8F5;
+  --centivo-white: #FFFFFF;
+  --centivo-gray-muted: #8A847A;
+  
+  /* Impact Colors (Warm Palette) */
+  --centivo-terracotta: #C4654A;
+  --centivo-sage: #7A9E7E;
+  --centivo-dusty-blue: #6B8CA4;
+
+  /* Typography */
+  --centivo-font-display: 'Cormorant Garamond', serif;
+  --centivo-font-body: 'DM Sans', sans-serif;
+
+  /* Shadows */
+  --centivo-shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --centivo-shadow-medium: 0 8px 24px rgba(0, 0, 0, 0.08);
+
+  /* Border Radius */
+  --centivo-radius-sm: 8px;
+  --centivo-radius-md: 12px;
+  --centivo-radius-lg: 16px;
+}
+
+body {
+  background-color: var(--centivo-cream);
+  color: var(--centivo-charcoal);
+  font-family: var(--centivo-font-body);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--centivo-font-display);
+  font-weight: 600;
+}

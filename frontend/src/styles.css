@@ -1,0 +1,30 @@
+@import "./styles/tokens.css";
+
+/* Base Utilities */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.btn-primary {
+  background-color: var(--centivo-amber);
+  color: var(--centivo-white);
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--centivo-radius-sm);
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.card {
+  background-color: var(--centivo-white);
+  border-radius: var(--centivo-radius-md);
+  box-shadow: var(--centivo-shadow-soft);
+  padding: 1.5rem;
+}
